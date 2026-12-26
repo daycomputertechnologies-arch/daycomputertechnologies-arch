@@ -31,3 +31,4 @@ Cardano · Avalanche · BNB Chain · EVM
 - Email: daycomputertechnologies@gmail.com
 - X: https://x.com/daytaps
 - LinkedIn: https://www.linkedin.com/in/day-tapoya-066b5010/
+- Whatsapp: +27620197353
